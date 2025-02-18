@@ -3,6 +3,7 @@
 * [Distillation - Fabrication](https://github.com/AranaiRa/MagiChem/wiki/Distillation-%E2%80%90-Fabrication)
 * [Coloration](https://github.com/AranaiRa/MagiChem/wiki/Coloration)
 * [Conjuration](https://github.com/AranaiRa/MagiChem/wiki/Conjuration)
+* [Sublimation](https://github.com/AranaiRa/MagiChem/wiki/Sublimation)
 * [Info Panel](https://github.com/AranaiRa/MagiChem/wiki/Info-Panel-Recipes)
 
 ***
