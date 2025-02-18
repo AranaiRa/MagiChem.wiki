@@ -4,6 +4,7 @@
 * [Coloration](https://github.com/AranaiRa/MagiChem/wiki/Coloration)
 * [Conjuration](https://github.com/AranaiRa/MagiChem/wiki/Conjuration)
 * [Sublimation](https://github.com/AranaiRa/MagiChem/wiki/Sublimation)
+* [Sublimation Ritual](https://github.com/AranaiRa/MagiChem/wiki/Sublimation-Ritual)
 * [Info Panel](https://github.com/AranaiRa/MagiChem/wiki/Info-Panel-Recipes)
 
 ***
