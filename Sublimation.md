@@ -76,7 +76,7 @@ The materia items (eg: `magichem:admixture_whimsy`) to be infused into the item 
 ### Description
 These recipes allow the Nexus to infuse materia into a collection of items to create something new. Sublimation recipes are somewhat unique in that they can have up to five stages, each requiring different items and materia, consuming more Academic Slurry, and having more and more ornate visual effects. You must include at least one stage.
 
-If you're looking for Sublimations performed with the Ritual of the Balanced, check out the Ritual Sublimation page instead.
+If you're looking for Sublimations performed with the Ritual of the Balanced, check out the [Ritual Sublimation](https://github.com/AranaiRa/MagiChem/wiki/Sublimation-Ritual) page instead.
 
 ![image](https://github.com/user-attachments/assets/0d4707e0-8ea6-4852-b8dc-93a56da97317)
 
