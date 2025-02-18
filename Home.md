@@ -1,0 +1,3 @@
+![magichem's logo](https://media.forgecdn.net/attachments/description/982204/description_af23e6b2-20cf-42ed-a617-82e7f9382476.png)
+
+Welcome to MagiChem's recipe and feature documentation for packmakers! You're not going to find information about how to play MagiChem here, but you will find details about what you can do with MagiChem's various recipe types if you want to do custom work for your modpack.
