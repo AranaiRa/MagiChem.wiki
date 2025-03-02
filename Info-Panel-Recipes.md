@@ -3,7 +3,7 @@
 {
   "type": "magichem:info_panel",
   "output": "A",
-  "info": "C"
+  "info": "B"
 }
 ```
 
