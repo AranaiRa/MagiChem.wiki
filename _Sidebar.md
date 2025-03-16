@@ -9,3 +9,6 @@
 * [Sublimation Ritual](https://github.com/AranaiRa/MagiChem/wiki/Sublimation-Ritual)
 
 ***
+
+# Translator's Guide
+* [Concepts](https://github.com/AranaiRa/MagiChem/wiki/Translator's-Guide:-Concepts)
