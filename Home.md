@@ -2,4 +2,6 @@
 
 Welcome to MagiChem's recipe and feature documentation for packmakers! You're not going to find information about how to play MagiChem here, but you will find details about what you can do with MagiChem's various recipe types if you want to do custom work for your modpack.
 
+Also included are guides for translators to help convey the intended tone in bringing MagiChem's writing to other languages.
+
 See the sidebar for links to the various recipe types' documentation.
