@@ -12,5 +12,6 @@
 
 # Translator's Guide
 * [Concepts](https://github.com/AranaiRa/MagiChem/wiki/Translator's-Guide:-Concepts)
+* [Advancements](https://github.com/AranaiRa/MagiChem/wiki/Translator's-Guide:-Advancements)
 
 ***
