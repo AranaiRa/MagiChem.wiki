@@ -1,6 +1,6 @@
 Devices will be listed first, and then other blocks. All blocks are listed alphabetically by their registry name.
 
-Any registry name that ends in `_router` should share the name of the unmodified registry. For example, `centrifuge` and `centrifuge_router` should have the same translated name.
+Any registry name that ends in `_router` should share the name of the unmodified registry name. For example, `centrifuge` and `centrifuge_router` should have the same translated name.
 
 ***
 
@@ -53,3 +53,5 @@ Any registry name that ends in `_router` should share the name of the unmodified
 Several of these devices have a greatly improved version available at tier 4 that starts with the word "Grand". The names of these devices should be the same, but the improved version should have an addition to the name that implies great improvement, mastery, perfection, or a culmination of your efforts. Affected registry names are `grand_centrifuge`, `grand_circle_fabrication`, `grand_distillery`, and `grand_fusery`.
 
 ***
+
+_Other blocks TBD_
