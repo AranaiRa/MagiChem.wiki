@@ -1,4 +1,4 @@
-Devices will be listed first, and then other blocks. All blocks are listed alphabetically by their registry name.
+Devices will be listed first, and then other blocks. All blocks are listed alphabetically by their registry name, except in the case of Signalites, which are all clumped together at the end. Storage blocks (like bleached amethyst blocks) are not listed, just use the naming conventions that vanilla Minecraft sets for these (E.G. Amethyst → Block of Amethyst).
 
 Any registry name that ends in `_router` should share the name of the unmodified registry name. For example, `centrifuge` and `centrifuge_router` should have the same translated name.
 
@@ -54,4 +54,48 @@ Several of these devices have a greatly improved version available at tier 4 tha
 
 ***
 
-_Other blocks TBD_
+`two_state_lever` (**Two-State-Lever**) — Be direct when translating these. This is a lever that has two potential states. Other variants are `three_state_lever`, `four_state_lever`, `five_state_lever`, and `six_state_lever`.
+
+`cluster_signalite` (**Signalite Cluster**) — Follow whatever the naming conventions of clusters established by vanilla amethyst in your langauge. Other growth states are `cluster_signalite_small`, `cluster_signalite_medium`, and `cluster_signalite_large`. 
+
+`cluster_vinteum` (**Vinteum Crystal Cluster**) — Follow whatever the naming conventions of clusters established by vanilla amethyst in your langauge. Other growth states are `cluster_vinteum_small`, `cluster_vinteum_medium`, and `cluster_vinteum_large`.
+
+`construct_pressure_plate` (**Construct Pressure Plate**) — The name should tell the player that this is a pressure plate that can only be triggered by a construct.
+
+`crystal_candle` (**Crystal Candle**) — This one can probably be translated literally. It's a floating crystal that can be used as a light source.
+
+`experience_exchanger` (**Experience Exchanger**) — The device switches experience from its fluid state (Academic Slurry) to experience points stored in a Crystal of Memories and vice versa. You can reference memories in the name instead of if the word "memories" is part of the Crystal of Memories' name in your language.
+
+`magic_mirror` (**Magic Mirror**) — This can probably be translated literally.
+
+`materia_manifest` (**Materia Manifest**) — The English name uses the word "Manifest" for alliteration, but the alliteration is not necessary. Anything that implies to the player that they can check what materia they have stored nearby is fine.
+
+`mirror_glass_block` (**Mirror Glass Block**) — This can probably be translated literally, but if you want to use a name that has a bit of mysteriousness that's also fine. The texture does shift to show the labyrinth in the mirror dimension every so often, making reference to that is also fine.
+
+`occulted_cinder` (**Occulted Cinder**) — "Occult" means "that which is hidden". It's a hidden light source, so any name that refers to that should work. The "cinder" part refers to it being a remnant of a flame that magically casts no heat.
+
+`prismatic_conduit` (**Prismatic Conduit**) — "Prismatic" refers to something that splits light into a rainbow. Rainbow references in the name are good, but you can also refer to combination or fusion. The same logic applies to `prismatic_conduit_lesser`.
+
+***
+
+`signalite` (**Signalite**) — "Signal" refers to redstone signals, and "-ite" is a geology term that refers to minerals. Feel free to come up with something poetic of your own if you don't feel like "signal rock" is elegant in your language. Avoid calling it "redcrystal"; while it was inspired by Automagy's redcrystal, I don't want to infringe on their work.
+
+`signalite_aggregating` (**Aggregating Signalite**) — To aggregate is to collect a bunch of stuff in one place. This signalite adds its inputs together.
+
+`signalite_burnishing` (**Burnishing Signalite**) — To burnish is to polish, to wear down the rough edges. This signalite averages its inputs.
+
+`signalite_chaotic` (**Chaotic Signalite**) — This signalite is full of chaos because it doesn't have a consistent input, it generates random numbers.
+
+`signalite_devouring` (**Devouring Signalite**) — To devour is to eat with particular ferociousness or messiness. This signalite reduces signal strength above a certain level to its configured number.
+
+`signalite_gatekeeping` (**Gatekeeping Signalite**) — To gatekeep is to prevent passage to all but those who fit your criteria. This signalite won't transmit a signal unless it's strong enough.
+
+`signalite_meticulous` (**Meticulous Signalite**) — To be meticulous is to be very, very focused on small details. This signalite reads the bits in binary numbers.
+
+`signalite_negating` (**Negating Signalite**) — To negate is to set something to its opposite. This signalite inverts incoming signals.
+
+`signalite_singing` (**Singing Signalite**) — The name should imply that the stone is singing a song that people can't hear.
+
+`signalite_listening` (**Listening Signalite**) — The name should imply that the stone is listening for a song that people can't hear.
+
+`signalite_seer` (**Signalite Seer**) — A Seer is another word for an oracle or a magician that performs divination; a fortune-teller. Preserving this meaning isn't strictly necessary, you can reference magical practices like scrying, clairvoyance, or you can reference the fact that it's a ranged comparator if you can't come up with something more magic-sounding.
