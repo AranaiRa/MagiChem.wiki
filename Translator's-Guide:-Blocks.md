@@ -68,6 +68,8 @@ Several of these devices have a greatly improved version available at tier 4 tha
 
 `magic_mirror` (**Magic Mirror**) — This can probably be translated literally.
 
+`magichemical_mechanism` (**Magichemical Mechanism**) — The name should imply that this is a bunch of machine parts that magically process chemicals. Keeping the reference to the name of the mod is not necessary.
+
 `materia_manifest` (**Materia Manifest**) — The English name uses the word "Manifest" for alliteration, but the alliteration is not necessary. Anything that implies to the player that they can check what materia they have stored nearby is fine.
 
 `mirror_glass_block` (**Mirror Glass Block**) — This can probably be translated literally, but if you want to use a name that has a bit of mysteriousness that's also fine. The texture does shift to show the labyrinth in the mirror dimension every so often, making reference to that is also fine.
