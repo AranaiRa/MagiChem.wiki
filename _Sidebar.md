@@ -15,5 +15,6 @@
 * [Advancements](https://github.com/AranaiRa/MagiChem/wiki/Translator's-Guide:-Advancements)
 * [Blocks](https://github.com/AranaiRa/MagiChem/wiki/Translator's-Guide:-Blocks)
 * [Items](https://github.com/AranaiRa/MagiChem/wiki/Translator's-Guide:-Items)
+* [Fluids](https://github.com/AranaiRa/MagiChem/wiki/Translator's-Guide:-Fluids)
 
 ***
