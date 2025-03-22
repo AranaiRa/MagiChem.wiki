@@ -70,44 +70,52 @@ _PLEASE NOTE_: Litanies have a temporary name in English until I come up with so
 
 ***
 
-`` (****) — 
+`silver_dust` (**Grains of Quicksilver**) — The name should imply that the material has been shaved down into a coarse powder. "Quicksilver" literally refers to the real world element mercury, but in MnA's lore it is a completely different material.
 
-`` (****) — 
+`tarnished_silver_lump` (**Tarnished Quicksilver Lump**) — The name should imply that all of the grains have melted back together and become stained. 
 
-`` (****) — 
+***
 
-`` (****) — 
+`focusing_catalyst` (**Focusing Catalyst**) — The word "catalyst" is used because the rod's presence alone stirs the circle to action, creating lightning bolts that strike the circle. The word "focusing" is a lore hint, it's drawing in ambient energy nearby and concentrating it into lightning bolts.
 
-`` (****) — 
+`focusing_catalyst_warped` (**Warped Focusing Catalyst**) — The name should imply that the focusing catalyst has been twisted into an unusable shape.
 
-`` (****) — 
+`focusing_catalyst_core_depleted` (**Depleted Catalyst Core**) — The name should imply that the core of the Focusing Catalyst has been drained of its power.
 
-`` (****) — 
+`focusing_catalyst_core` (**Catalyst Core**) — The name should imply that this is the center of the focusing catalyst.
 
-`` (****) — 
+`focusing_catalyst_casing` (**Damaged Catalyst Casing**) — The name should imply that this is the outer shell of the focusing catalyst.
 
-`` (****) — 
+***
 
-`` (****) — 
+`amplifying_prism` (**Amplifying Prism**) — This reagent draws in light and strengthens it, hence the word "amplifying".
 
-`` (****) — 
+`malformed_brindle_glass` (**Malformed Brindle Glass**) — "Malformed" refers to something that was created or twisted into the wrong shape. "Brindle" usually refers animal pelts that have streaks of different colors, but is used here to refer to glass that's streaked with all manner of colors.
 
-`` (****) — 
+`refractive_crystal_glass` (**Refractive Crystal Glass**) — "Refractive" refers to the bending of light. This glass is ideal to carve a prism out of. The same logic applies to `refractive_crystal_sand` and `refractive_crystal_grit`.
 
-`` (****) — 
+`brindle_grit_red`, `brindle_grit_yellow`, `brindle_grit_green`, `brindle_grit_cyan`, `brindle_grit_blue`, and `brindle_grit_magenta` are all the ground-down form of Malformed Brindle Glass. The most important thing to get across is what color the pile of grit is.
 
-`` (****) — 
+***
 
-`` (****) — 
+`auxiliary_circle_array` (**Auxiliary Circle Array**) — This is a series of six magical devices that project additional magic circles for the Circle of Power to use—"Auxiliary" refers to secondary things that support a primary thing. "Array" in this context refers to the strict formation the projection apparati fly in.
 
-`` (****) — 
+`auxiliary_circle_array_single` (**Circle Projection Apparatus**) — "Projection" refers to the way the device creates a magic circle out of enchanted light. An "Apparatus" is a piece of technical equipment needed to perform a task.
 
-`` (****) — 
+`auxiliary_circle_array_single_damaged` (**Ruined Projection Apparatus**) — The name should imply that the apparatus is completely unusable in its current state.
 
-`` (****) — 
+`auxiliary_circle_array_gem_damaged` (**Light-wracked Projection Gem**) — The flavor text of this item describes it as "light-poisoned"; imply that the light that passes through the object has somehow become _wrong_. Referencing poison or disease is valid, especially if the term is used in a way that sounds at least a little bit wrong to the listener. It should be something that comes across as impossible.
 
-`` (****) — 
+`auxiliary_circle_array_gem` (**Coronal Projection Gem**) — "Coronal" refers either to a crown or to the sun. This is metaphorically the light-bearing core of the device, like the sun is to our solar system.
 
-`` (****) — 
+`auxiliary_circle_array_core_damaged` (**Dissonant Crystal Core**) — "Dissonant" refers to sounds that clash with one another. Any reference to unpleasant noise is acceptable here.
 
-`` (****) — 
+`auxiliary_circle_array_core` (**Concordant Crystal Core**) — "Concordant" means "in agreement with". The sounds that this crystal emits work with one another to shape the light from the gem.
+
+`auxiliary_circle_array_casing_damaged` (**Befouled Projection Casing**) — "Befouled" refers to something that's past the point of being dirty, it's utterly revolting, disgusting beyond measure. The thought of touching it should make you cringe.
+
+`auxiliary_circle_array_casing` (**Pristine Projection Casing**) — "Pristine" means something that is perfect and clean.
+
+`auxiliary_circle_array_pennon_damaged` (**Contorted Pennon**) — To be "Contorted" is to be twisted into a wildly different shape. A "Pennon" is a type of long, triangular flag, something that flaps in the breeze. Wing or feather imagery in your word choice is also acceptable.
+
+`auxiliary_circle_array_pennon` (**Guidance Pennon**) — These attachments guide the device as it floats through the air.
