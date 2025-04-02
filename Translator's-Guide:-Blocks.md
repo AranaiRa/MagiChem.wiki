@@ -90,6 +90,8 @@ Several of these devices have a greatly improved version available at tier 4 tha
 
 `signalite_devouring` (**Devouring Signalite**) — To devour is to eat with particular ferociousness or messiness. This signalite reduces signal strength above a certain level to its configured number.
 
+`signalite_equating` (**Equating Signalite**) — This signalite outputs a full strength signal if its input matches its target setting. The name should imply that a comparison is happening and something must equal something else.
+
 `signalite_gatekeeping` (**Gatekeeping Signalite**) — To gatekeep is to prevent passage to all but those who fit your criteria. This signalite won't transmit a signal unless it's strong enough.
 
 `signalite_meticulous` (**Meticulous Signalite**) — To be meticulous is to be very, very focused on small details. This signalite reads the bits in binary numbers.
