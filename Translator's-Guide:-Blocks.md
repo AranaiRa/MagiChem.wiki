@@ -40,6 +40,8 @@ Any registry name that ends in `_router` should share the name of the unmodified
 
 `materia_jar_quad` (**Materia Jar Quad**) — Four materia jars.
 
+`materia_reflector` (**Materia Reflector**) — The object is a mirrored surface, but it also "reflects" the contents of the Mirror Labyrinth. The name should include some reference to its nature as a mirror.
+
 `materia_vessel` (**Materia Vessel**) — A container for holding materia, but a bigger container than a jar.
 
 `mirror_labyrinth` (**Mirror Labyrinth**) — The name should imply a huge maze of mirrors.
