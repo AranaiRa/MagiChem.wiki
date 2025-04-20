@@ -54,6 +54,8 @@ Advancements will be listed in order by translation key.
 
 `grand_distillery` (**A River of Many Colors**) — This is a poetic description of what it looks like when you have advanced constructs sorting many types of Materia into containers.
 
+`grand_fusery` (**Like the Dawn**) — This name has two meanings; it literally refers to the sun-like sphere of energy that the Grand Fusery makes while in operation, but it's also a reference to the song "Like the Dawn" by the Oh Hellos. Any name that references solar themes is probably fine.
+
 `iris_argenti` (**Metal Without, Prism Within**) — This should reference both the metal casing and the inner, colorful light of an Iris Argenti ingot.
 
 `laboratory_charm` (**Full-Scale Automated Production**) — This is a reference to a line from the movie [Chicken Run](https://en.wikipedia.org/wiki/Chicken_Run). Preserving the reference is not necessary, something related to industrialization or a terminal upgrade is fine.
@@ -65,6 +67,8 @@ Advancements will be listed in order by translation key.
 `materia_manifest` (**Gooey Decimal System**) — This is a pun on the [Dewey Decimal System](https://en.wikipedia.org/wiki/Dewey_Decimal_Classification), a system that American school libraries used to catalogue books (though larger libraries have largely started moving to a different system). Preserving this pun is not necessary, something about alchemical substances and classification is fine.
 
 `materia_vessel` (**Gloopier, Saucier Jars**) — This is just an even sillier version of the Materia Jar advancement. Same rules as that one, but this implies more because Vessels hold more than Jars.
+
+`mirror_labyrinth` (**Silvery Minotaur Not Included**) — This is a reference to the Greek myth of Theseus and the Minotaur who lives in the labyrinth. If Greek mythology is not culturally relevant in your country, feel free to come up with something else based on a story about a maze.
 
 `perfected_electrum` (**The Ideal Alloy**) — Electrum is used in MagiChem's lore to move and process Materia because it has a perfect balance of properties from its three component parts: Gold (enchantability, malleability), Silver (alchemically inert, magically resonant), and Alchemical Waste (alchemically inert).
 
