@@ -5,3 +5,7 @@ Welcome to MagiChem's recipe and feature documentation for packmakers! You're no
 Also included are guides for translators to help convey the intended tone in bringing MagiChem's writing to other languages.
 
 See the sidebar for links to the various recipe types' documentation.
+
+***
+
+Community-created mod compatibility datapacks [can be found on this page](https://github.com/AranaiRa/MagiChem/wiki/Community-Datapacks).
