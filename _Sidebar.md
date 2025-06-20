@@ -18,3 +18,7 @@
 * [Fluids](https://github.com/AranaiRa/MagiChem/wiki/Translator's-Guide:-Fluids)
 
 ***
+
+# [Community Mod-Compatibility Datapacks](https://github.com/AranaiRa/MagiChem/wiki/Community-Datapacks)
+
+***
