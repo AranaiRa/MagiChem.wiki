@@ -19,6 +19,7 @@
 
 ***
 
-# [Community Mod-Compatibility Datapacks](https://github.com/AranaiRa/MagiChem/wiki/Community-Datapacks)
+# Community
+* [Mod-Compatibility Datapacks](https://github.com/AranaiRa/MagiChem/wiki/Community-Datapacks)
 
 ***
