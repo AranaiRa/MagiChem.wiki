@@ -21,5 +21,6 @@
 
 # Community
 * [Mod-Compatibility Datapacks](https://github.com/AranaiRa/MagiChem/wiki/Community-Datapacks)
+* [How to Create a Mod Compatibility Module Submission](https://github.com/AranaiRa/MagiChem/wiki/How-to-Create-a-Mod-Compatibility-Module-Submission)
 
 ***
