@@ -6,4 +6,6 @@ After following the "Download" link to the github page, click the button with th
 
 ***
 
-[Entangled](https://www.curseforge.com/minecraft/mc-mods/entangled) — [Download](https://github.com/AranaiRa/MagiChem/blob/1.20.1/community/recipeDatapacks/magichemCompat_entangled_v1.1.zip)
+[Entangled](https://www.curseforge.com/minecraft/mc-mods/entangled) — By Collecter128 — [Download](https://github.com/AranaiRa/MagiChem/blob/1.20.1/community/recipeDatapacks/magichemCompat_entangled_v1.1.zip)
+
+[Planters](https://www.curseforge.com/minecraft/mc-mods/planters-forge) — By Fredhoof — [Download](https://github.com/AranaiRa/MagiChem/blob/1.20.1/community/recipeDatapacks/magichemCompat_planters_v1.0.zip)
