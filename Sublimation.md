@@ -58,12 +58,12 @@ What tier this recipe becomes selectable in the Nexus's recipe picker. Obviously
 ### B - Integer
 What level of Wisdom Stone is required for the recipe to appear in the recipe list.
 
-* 0 — The recipe is always visible
-* 1 — Ashen Wisdom Stone or better required
-* 2 — Bleached Wisdom Stone or better required
-* 3 — Yellowed Wisdom Stone or better required
-* 4 — Flushed Wisdom Stone or better required
-* 5 — Philosopher's Stone required 
+* 0 - The recipe is always visible
+* 1 - Ashen Wisdom Stone or better required
+* 2 - Bleached Wisdom Stone or better required
+* 3 - Yellowed Wisdom Stone or better required
+* 4 - Flushed Wisdom Stone or better required
+* 5 - Philosopher's Stone required 
 
 ### C - Resource Location
 The advancement that the player **must** have in order for the recipe to appear in the recipe list. This parameter is **optional**, if no advancement is required, just delete this line.
