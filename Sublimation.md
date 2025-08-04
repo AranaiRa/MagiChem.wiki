@@ -53,10 +53,17 @@
 ***
 
 ### A - Integer
-What tier this recipe becomes selectable in the Nexus's recipe picker. Obviously, this must be a number between 1 and 5, you cannot enable tier 0 Sublimation recipes.
+What tier this recipe becomes selectable in the Nexus's recipe picker. Obviously, this must be a number between 1 and 5, you cannot enable tier 0 Sublimation recipes. Sublimation recipes should generally be set to no lower than Tier 2, as the Nexus is not craftable at Tier 1.
 
 ### B - Integer
-This parameter will currently only break your recipe if set to a value other than 0. It will become a critical part of the recipe come MagiChem 0.5.0, but until then always set this to 0.
+What level of Wisdom Stone is required for the recipe to appear in the recipe list.
+
+* 0 — The recipe is always visible
+* 1 — Ashen Wisdom Stone or better required
+* 2 — Bleached Wisdom Stone or better required
+* 3 — Yellowed Wisdom Stone or better required
+* 4 — Flushed Wisdom Stone or better required
+* 5 — Philosopher's Stone required 
 
 ### C - Resource Location
 The advancement that the player **must** have in order for the recipe to appear in the recipe list. This parameter is **optional**, if no advancement is required, just delete this line.
