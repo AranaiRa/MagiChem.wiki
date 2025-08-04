@@ -22,11 +22,9 @@ What item (eg: `minecraft:dirt`) is used as an input. Illumination recipes can o
 ### B - Integer
 What type of Lumins are used.
 
-1 - Solar
-
-2 - Lunar
-
-3 - Sidereal
+* 1 - Solar
+* 2 - Lunar
+* 3 - Sidereal
 
 If you have an item that can have different craft results depending on the type of Lumins it receives, make a separate recipe file for each output.
 
