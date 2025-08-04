@@ -4,9 +4,11 @@
 * [Fixation - Separation](https://github.com/AranaiRa/MagiChem/wiki/Fixation-%E2%80%90-Separation)
 * [Coloration](https://github.com/AranaiRa/MagiChem/wiki/Coloration)
 * [Conjuration](https://github.com/AranaiRa/MagiChem/wiki/Conjuration)
+* [Illumination](https://github.com/AranaiRa/MagiChem/wiki/Illumination)
 * [Info Panel](https://github.com/AranaiRa/MagiChem/wiki/Info-Panel-Recipes)
 * [Sublimation](https://github.com/AranaiRa/MagiChem/wiki/Sublimation)
 * [Sublimation Ritual](https://github.com/AranaiRa/MagiChem/wiki/Sublimation-Ritual)
+* [Vitriolation](https://github.com/AranaiRa/MagiChem/wiki/Vitriolation)
 
 ***
 
