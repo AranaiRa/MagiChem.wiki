@@ -7,7 +7,7 @@
   "acidConsumed": 200,
   "duration": 200,
   "inputItem": { "item": "yourmodidhere:youritemidhere", "count": 1 },
-  "resultItem": { "item": "yourmodidhere:youritemidhere", "count": 1 }
+  "resultItem": { "item": "yourmodidhere:youritemidhere", "count": 1 },
   "resultFluid": { "fluid": "yourmodidhere:yourfluididhere", "amount": 1000 },
   "outputForCodex": "yourmodidhere:youritemidhere"
 }
