@@ -36,11 +36,11 @@ The Coloring Cauldron ignores this parameter.
 
 If you don't want a colorless option, set it to the same item as any one of your colored options and the recipe panel won't display the colorless option. This parameter will be made optional in the future, but for now you have to use this workaround.
 
-`color`: What color the item in the block is using. Valid color strings are `red`, `orange`, `yellow`, `lime`, `green`, `cyan`, `light_blue`, `blue`, `purple`, `magenta`, `pink`, `brown`, `black`, `gray`, `light_gray`, and `white`.
+`outputs/color`: What color the item in the block is using. Valid color strings are `red`, `orange`, `yellow`, `lime`, `green`, `cyan`, `light_blue`, `blue`, `purple`, `magenta`, `pink`, `brown`, `black`, `gray`, `light_gray`, and `white`.
 
 You cannot use any color more than once in the same recipe.
 
-`item`: The item (eg: `minecraft:dirt`) that results when an operation of the color noted in the F parameter occurs.
+`outputs/item`: The item (eg: `minecraft:dirt`) that results when an operation of the color noted in the F parameter occurs.
 
 ***
 
