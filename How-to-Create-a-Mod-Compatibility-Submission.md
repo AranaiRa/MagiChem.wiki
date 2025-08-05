@@ -1,7 +1,8 @@
 # Recipes
 The biggest task for setting up a mod compatibility datapack is assigning a Distillation/Fabrication recipe to all (or most) obtainable items added by the mod. Since you're building a pack to be submitted as part of MagiChem's out-of-the-box cross-mod compatibility, the recipe requires an additional block to tell Forge/NeoForged not to try to load the recipe if your mod isn't loaded. Use the template below to get started.
 
-```{
+```
+{
   "type": "forge:conditional",
   "recipes": [
     {
