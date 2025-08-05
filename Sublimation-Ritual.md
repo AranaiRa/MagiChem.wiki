@@ -3,33 +3,30 @@
 {
   "type": "magichem:sublimation_ritual",
   "object": {
-    "item": "A",
-    "count": B
+    "item": "yourmodidhere:youritemidhere",
+    "count": 1
   },
-  "materia_type_one": { "item": "C", "count": D },
-  "materia_type_two": { "item": "C", "count": D },
+  "materia_type_one": { "item": "magichem:admixture_something", "count": 10 },
+  "materia_type_two": { "item": "magichem:admixture_something", "count": 10 },
   "components": [
-    { "item": "E" },
-    { "item": "E" },
-    { "item": "E" }
+    { "item": "yourmodidhere:youritemidhere" },
+    { "item": "yourmodidhere:youritemidhere" },
+    { "item": "yourmodidhere:youritemidhere" }
   ]
 }
 ```
 
 ***
 
-### A and B - Item Slug and Integer
-The item (eg: `minecraft:dirt`) that's crafted by the ritual. Count determines how many are in the stack.
+`object/item` & `object:count`: The item (eg: `minecraft:dirt`) that's crafted by the ritual. Count determines how many are in the stack.
 
-### C and D - Item Slug (MagiChem Materia) and Integer
-The materia items (eg: `magichem:admixture_whimsy`) to be infused into the item ingredients.
+`materia_type_one` & `materia_type_two`: The materia items (eg: `magichem:admixture_whimsy`) to be infused into the item ingredients.
 
 You must use exactly two types of materia for Sublimation Ritual recipes.
 
-### E - Item Slug
-What items get consumed by the recipe. There's no count parameter here, you can only put one item on a ritual rune.
+`components/item`: What items get consumed by the recipe. There's no count parameter here, you can only put one item on a ritual rune.
 
-You must use exactly three item ingredients for Sublimation Ritual recipes.
+You can use between one and three ingredient items per recipe.
 
 ***
 
