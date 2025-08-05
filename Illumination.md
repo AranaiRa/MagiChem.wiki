@@ -2,25 +2,23 @@
 ```
 {
   "type": "magichem:illumination",
-  "input": A,
+  "input": "yourmodidhere:youritemidhere",
   "lumins": {
-    "type": B,
-    "minutes": C
+    "type": 2,
+    "minutes": 14
   },
   "result": {
-    "item": D,
-    "count": E
+    "item": "yourmodidhere:youritemidhere",
+    "count": 1
   }
 }
 ```
 
 ***
 
-### A - Item Slug
-What item (eg: `minecraft:dirt`) is used as an input. Illumination recipes can only transform single items, there is no count parameter.
+`input`: What item (eg: `minecraft:dirt`) is used as an input. Illumination recipes can only transform single items, there is no count parameter.
 
-### B - Integer
-What type of Lumins are used.
+`lumins/type`: What type of Lumins are used.
 
 * 1 - Solar
 * 2 - Lunar
@@ -28,11 +26,9 @@ What type of Lumins are used.
 
 If you have an item that can have different craft results depending on the type of Lumins it receives, make a separate recipe file for each output.
 
-### C - Integer
-The amount of time, in minutes, that it takes to perform the craft.
+`lumins/minutes`: The amount of time, in minutes, that it takes to perform the craft.
 
-### D & E - Item Slug
-What item (eg: `minecraft:dirt`) gets created at the end of the recipe process.
+`result/item` & `result/count`: What item (eg: `minecraft:dirt`) gets created at the end of the recipe process. Count is a mandatory parameter, if you want the result to give a single item then use 1 here.
 
 ***
 
