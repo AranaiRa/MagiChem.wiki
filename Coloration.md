@@ -10,14 +10,8 @@
     "item": "yourmodidhere:youritemidhere"
   },
   "outputs": [
-    {
-      "color": "red",
-      "item": "yourmodidhere:youritemidhere"
-    },
-    {
-      "color": "green",
-      "item": "yourmodidhere:youritemidhere"
-    }
+    { "color": "red", "item": "yourmodidhere:youritemidhere" },
+    { "color": "green", "item": "yourmodidhere:youritemidhere" }
   ]
 }
 ```
