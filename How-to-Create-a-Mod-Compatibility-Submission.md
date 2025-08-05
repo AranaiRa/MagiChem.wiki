@@ -20,7 +20,7 @@ The biggest task for setting up a mod compatibility datapack is assigning a Dist
 
 You can find breakdowns on how each of the MagiChem recipe types work on the sidebar to the right. Copy everything in the page's recipe template, select everything between the `//` in the template above, and paste it.
 
-### Example
+# Example
 Let's say you want to add a Vitriolation recipe to Botania that turns a piece of Floral Fertilizer into a handful of Pasture Seeds. Start by copying the template above into an editor of choice.
 
 <img width="619" height="323" alt="image" src="https://github.com/user-attachments/assets/aa1a96a1-fd1f-4375-9a42-b57f568f3716" />
