@@ -81,6 +81,14 @@ There is no count parameter here, recipe stages can only consume a single item p
 
 `stages/materia/item` & `stages/materia/count`: The materia items (eg: `magichem:admixture_whimsy`) to be infused into the item ingredients. Unlike the recipe result above, the count parameter is mandatory here. You must use at least one and can use up to five materia types in each recipe stage.
 
+Please follow the MagiChem style guide when setting up the order of materia in your recipe. Not adhering to this order won't break your datapack or anything, but it will save me work later when I integrate it into the mod if I don't have to go fix the materia order for consistency.
+
+* First, elemental essentia in the order Ender → Earth → Water → Air → Fire → Arcane. Always use this order regardless of quantity.
+* Next, admixtures in order of descending quantity (bigger stacks first). If multiple admixtures have the same quantity, list them in alphabetical order by their English name.
+* Next, quality essentia in the order Conceptual → Verdant → Fleshy → Nourishing → Rotten → Mineral → Wrought → Precious. Always use this order regardless of quantity.
+* Finally, alchemy essentia in the order Nigredo → Albedo → Citrinitas → Rubedo. Always use this order regardless of quantity.
+
+
 ***
 
 ### Description
