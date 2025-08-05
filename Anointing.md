@@ -2,26 +2,22 @@
 ```
 {
   "type": "magichem:anointing",
-  "targetBlock": "A",
-  "materia": "B",
-  "chance": C,
-  "result": "D"
+  "targetBlock": "yourmodidhere:yourblockidhere",
+  "materia": "magichem:admixture_something",
+  "chance": 100.0,
+  "result": "yourmodidhere:yourblockidhere"
 }
 ```
 
 ***
 
-### A - Item Slug
-The block (eg: `minecraft:dirt`) to be targeted by the recipe.
+`targetBlock`: The block (eg: `minecraft:dirt`) to be targeted by the recipe.
 
-### B - Item Slug (MagiChem Materia)
-The materia type (eg: `magichem:admixture_whimsy`) consumed to attempt the recipe.
+`materia`: The materia type (eg: `magichem:admixture_whimsy`) consumed to attempt the recipe. Anointing always uses one materia dram at a time, if you want a recipe to require more than one materia on average, reduce the `chance` parameter instead (see below).
 
-### C - Float
-What chance out of 100.0 that the recipe is successful. Values over 100.0 have no additional effect and values 0.0 and below will result in a recipe that can never happen.
+`chance`: What chance out of 100.0 that the recipe is successful. Values over 100.0 have no additional effect and values 0.0 and below will result in a recipe that can never happen.
 
-### D - Item Slug
-The block (eg: `minecraft:dirt`) that results from the recipe. This MUST be a block, you cannot convert a block into an item with Anointing recipes at this time.
+`result`: The block (eg: `minecraft:dirt`) that results from the recipe. This MUST be a block, you cannot convert a block into an item with Anointing recipes at this time.
 
 ***
 
