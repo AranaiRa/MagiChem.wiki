@@ -54,6 +54,7 @@ If the recipe does have a result item already, just delete this line.
 ### Description
 These recipes handle soaking an item in a fluid (usually an acid) to create a new item, a new fluid, or both.
 
-<img width="666" height="885" alt="image" src="https://github.com/user-attachments/assets/36c106be-6055-47aa-a7de-e0d6b918f84c" />
+<img width="670" height="894" alt="image" src="https://github.com/user-attachments/assets/eb27a120-e080-4057-809d-4ffa05b99110" />
+
 
 
