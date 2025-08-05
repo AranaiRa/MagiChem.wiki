@@ -47,5 +47,3 @@ Now we just change the values to match our vision for the recipe. Follow the gui
 And with that, our recipe is ready! We can load in a datapack in our modded instance and check to see if our recipe shows up in JEI by looking up either uses for Floral Fertilizer or recipes for Pasture Seeds.
 
 <img width="673" height="887" alt="image" src="https://github.com/user-attachments/assets/0d1efece-bece-4686-b938-e96c6161dfc7" />
-
-* The recipe does not have an output fluid
