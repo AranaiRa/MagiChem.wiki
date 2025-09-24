@@ -12,6 +12,8 @@ All items are listed alphabetically by their registry name. Items that share a c
 
 `cleaning_brush` (**Cleaning Brush**) — This can probably be translated literally. It's simply a mundane brush used for cleaning.
 
+`codex_materia` (**Codex Materia**) — This should follow a similar naming scheme to MnA's Codex Arcana.
+
 `cog_components` (**Cog Components**) — Though the item art only shows one, the name implies that there are several cogs. This plurality is important, please make sure you preserve it. This item has a variant called `sublime_cog_components`; the word "sublime" both refers to the sublimation process and is a synonym for "perfect".
 
 `debug_orb` (**Orb of Alchemical Creativity**) — Any name that implies that this is a creative mode item is fine.
