@@ -48,6 +48,10 @@ Any registry name that ends in `_router` should share the name of the unmodified
 
 `power_spike` (**Power Spike**) — The device is literally a spike driven into a device to transmit electricity, but the name is also a pun on a "power spike", a bad event where too much electricity enters a power grid and overloads it. The secondary meaning isn't necessary to preserve.
 
+`skywrath_altar` (**Skywrath Altar**) — The name implies that you're setting an item out for the angry judgment of the skies, a poetic reference to being smote by lightning by the gods in various mythologies.
+
+`skywrath_condenser` (**Skywrath Condenser**) — The 'condenser' part of the name implies that something is being drawn into the device and concentrated. It's deliberately a bit more "scientific" sounding than the Altar to represent better understanding of the underlying principles.
+
 `standing_retort` (**Standing Retort**) — A retort is a real-world chemistry device. The name should imply that the retort isn't a device on its own, but must be placed on top of something to have an effect.
 
 `variegator` (**Variegator**) — This is a made-up word based on the term "variegated" meaning "displaying many colors". The name should imply a device capable of imparting many different colors.
@@ -66,7 +70,12 @@ Several of these devices have a greatly improved version available at tier 4 tha
 
 `crystal_candle` (**Crystal Candle**) — This one can probably be translated literally. It's a floating crystal that can be used as a light source.
 
+`ensorcelled_soil` (**Ensorcelled Soil**) — This should imply that loose earth has been filled with magic. I elected not to use the word "enchanted" because that word has a very specific usage in Minecraft already.
+There are five variants of this block: Ensorcelled Loam (`ensorcelled_soil_forests`), Ensorcelled Sand (`ensorcelled_soil_wastes`), Ensorcelled Silt (`ensorcelled_soil_plains`), Ensorcelled Peat (`ensorcelled_soil_swamps`), and Ensorcelled Paddy (`ensorcelled_soil_depths`). Maintaining the exact name for the types of dirt isn't necessary as long as the name makes it clear that it's been transformed from basic Ensorcelled Soil.
+
 `experience_exchanger` (**Experience Exchanger**) — The device switches experience from its fluid state (Academic Slurry) to experience points stored in a Crystal of Memories and vice versa. You can reference memories in the name instead of if the word "memories" is part of the Crystal of Memories' name in your language.
+
+`lectern_with_codex_materia` (**Lectern**) — This needs to have the same name as the MnA Lectern in your language.
 
 `magic_mirror` (**Magic Mirror**) — This can probably be translated literally.
 
