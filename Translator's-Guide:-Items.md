@@ -16,6 +16,8 @@ All items are listed alphabetically by their registry name. Items that share a c
 
 `debug_orb` (**Orb of Alchemical Creativity**) — Any name that implies that this is a creative mode item is fine.
 
+`ensorcelled_fertilizer` (**Ensorcelled Fertilizer**) — This should imply that the fertilizer has been filled with magic. I elected not to use the word "enchanted" because that word has a very specific usage in Minecraft already.
+
 `glass_cutting_tools` (**Glass Cutting Tools**) — This can probably be translated literally. They're relatively mundane tools used for carving glass.
 
 `glass_orb` (**Glass Orb**) — This can probably be translated literally. It's a sphere carved out of glass.
