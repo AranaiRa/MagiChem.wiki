@@ -12,7 +12,7 @@ Existing biome Admixtures are:
 * **Swamps** — Very wet areas like jungles or swamps
 * **Wastes** — Very dry areas like badlands or deserts
 
-Biome admixtures aren't super 
+Additional biome Admixtures can be added on request, but consider whether existing biome Admixtures would work.
 
 ### Compatibility Admixtures
 
@@ -23,18 +23,22 @@ Existing compatibility Admixtures are:
 * **Spirit** — Made for Occultism
 * **Witchcraft** — Made for Hexerei
 
+Additional compatibility Admixtures can be added upon request.
+
 ### Faction Admixtures
 
 Some Admixtures are associated with specific Factions. Items that are associated with that Faction should include this Admixture. All "proper" Faction Admixtures contain Admixture of Sorcery, but there's at least one example of an Admixture that acts as both a Faction Admixture and a "normal" Admixture.
 
 With the exception of how Wizard is used below, "proper" Faction Admixtures shouldn't appear on random objects, only things heavily associated with the faction in question.
 
-Existing biome Admixtures are:
+Existing Faction Admixtures are:
 * **Demon** — Associated with the Demons of the Nether
 * **Exanimate** — Associated with the Undead
 * **Fey** — Associated with the Fey Courts
 * **Witchcraft** — Associated with the Hedge Witches from the MnA: Witchcraft addon; this isn't a "proper" Faction admixture but it describes the faction well enough that it gets used as one
 * **Wizard** — Associated with the Council of Wizards; this is also used for some fundamental items related to spellcasting, like Spell Recipes
+
+Additional Faction Admixtures can be added on request.
 
 ### Miscellaneous Considerations
 
