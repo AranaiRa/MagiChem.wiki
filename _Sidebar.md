@@ -1,6 +1,3 @@
-# Considerations
-* [Item Formulations](https://github.com/AranaiRa/MagiChem/wiki/Considerations-for-Item-Formulations)
-
 # Recipe Types
 * [Anointing](https://github.com/AranaiRa/MagiChem/wiki/Anointing)
 * [Distillation - Fabrication](https://github.com/AranaiRa/MagiChem/wiki/Distillation-%E2%80%90-Fabrication)
@@ -26,6 +23,7 @@
 
 # Community
 * [Mod-Compatibility Datapacks](https://github.com/AranaiRa/MagiChem/wiki/Community-Datapacks)
+* [Considerations for Item Formulations](https://github.com/AranaiRa/MagiChem/wiki/Considerations-for-Item-Formulations)
 * [How to Create a Mod Compatibility Submission](https://github.com/AranaiRa/MagiChem/wiki/How-to-Create-a-Mod-Compatibility-Submission)
 
 ***
