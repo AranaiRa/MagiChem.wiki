@@ -1,3 +1,5 @@
+* [Considerations for Item Formulations](https://github.com/AranaiRa/MagiChem/wiki/Considerations-for-Item-Formulations)
+
 # Recipe Types
 * [Anointing](https://github.com/AranaiRa/MagiChem/wiki/Anointing)
 * [Distillation - Fabrication](https://github.com/AranaiRa/MagiChem/wiki/Distillation-%E2%80%90-Fabrication)
