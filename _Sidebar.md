@@ -1,4 +1,5 @@
-* [Considerations for Item Formulations](https://github.com/AranaiRa/MagiChem/wiki/Considerations-for-Item-Formulations)
+# Considerations
+* [Item Formulations](https://github.com/AranaiRa/MagiChem/wiki/Considerations-for-Item-Formulations)
 
 # Recipe Types
 * [Anointing](https://github.com/AranaiRa/MagiChem/wiki/Anointing)
