@@ -57,6 +57,6 @@
 ### Description
 These recipes assign an alchemical formulation to an item or block and define whether it can be fabricated or not. The vast majority of default MagiChem recipes are actually not fabricatable; be careful what you allow the player to print with impunity.
 
-<img width="1400" height="659" alt="image" src="https://github.com/user-attachments/assets/7dcd56e5-5e0b-4bdf-a801-353ba9c99488" />
+![image](https://github.com/user-attachments/assets/7dcd56e5-5e0b-4bdf-a801-353ba9c99488)
 
 
