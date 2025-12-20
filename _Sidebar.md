@@ -1,9 +1,11 @@
 # Recipe Types
 * [Anointing](https://github.com/AranaiRa/MagiChem/wiki/Anointing)
 * [Distillation - Fabrication](https://github.com/AranaiRa/MagiChem/wiki/Distillation-%E2%80%90-Fabrication)
+* [Fluid Distillation - Fabrication](https://github.com/AranaiRa/MagiChem/wiki/Fluid-Distillation-%E2%80%90-Fabrication)
 * [Fixation - Separation](https://github.com/AranaiRa/MagiChem/wiki/Fixation-%E2%80%90-Separation)
 * [Coloration](https://github.com/AranaiRa/MagiChem/wiki/Coloration)
 * [Conjuration](https://github.com/AranaiRa/MagiChem/wiki/Conjuration)
+* [Fulmination](https://github.com/AranaiRa/MagiChem/wiki/Fulmination)
 * [Illumination](https://github.com/AranaiRa/MagiChem/wiki/Illumination)
 * [Info Panel](https://github.com/AranaiRa/MagiChem/wiki/Info-Panel-Recipes)
 * [Sublimation](https://github.com/AranaiRa/MagiChem/wiki/Sublimation)
