@@ -44,6 +44,6 @@
 ### Description
 These recipes some combination of items, materia, Eldrin power, and experience (in the form of Academic Slurry) into a new item on the Prime Aggregator. Of note, Exaltation recipes support very large numbers, making them ideal for very large projects to work towards over time for expert packs.
 
-![image](https://github.com/user-attachments/assets/7dcd56e5-5e0b-4bdf-a801-353ba9c99488)
+![image](https://github.com/user-attachments/assets/b5369cda-fae4-4d15-8512-1bcceab4df29)
 
 
