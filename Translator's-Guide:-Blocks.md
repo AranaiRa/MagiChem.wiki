@@ -14,13 +14,19 @@ Any registry name that ends in `_router` should share the name of the unmodified
 
 `actuator_fire` (**Inferno Engine**) — The word 'engine' should be translated as literally as possible, and there should be an implication of lots of heat or fire within the device.
 
+`actuator_neutral` (**Proto-Actuator**) — The name should imply that the device is a proof of concept, but not fully functional.
+
 `actuator_water` (**Deluge Purifier**) — The name should imply that the materia is being cleansed or purified using ridiculous amounts of water.
 
 ***
 
+`acid_basin` (**Acid Basin**) — This can probably be translated literally.
+
 `alchemical_nexus` (**Alchemical Nexus**) — A place where alchemy happens, a place that materia is brought to. Words that imply motion, centrality, or mixing are also valid choices.
 
 `alembic` (**Alembic**) — A real-world chemistry device. This can probably be translated literally.
+
+`astral_observer` (**Astral Observer**) — Uses light from distant celestial bodies to transform items. The name should imply something that's watching the heavens.
 
 `centrifuge` (**Centrifuge**) — A real-world chemistry device. This can probably be translated literally.
 
@@ -31,6 +37,8 @@ Any registry name that ends in `_router` should share the name of the unmodified
 `circle_toil` (**Circle of Toil**) — A place where work happens, the circle that a Construct walks in to push the wheel. Words used should imply hard work, but avoid terms that imply slavery or misery.
 
 `conjurer` (**Conjurer**) — A device that creates items out of nothing. The name should imply a sense of magic or mysteriousness, the items aren't being created with raw materials, they're simply appearing.
+
+`disintegration_pyre` (**Disintegration Pyre**) — A device that can be used to damage an item down to a particular percentage of its max durability. The name should imply a flame that rapidly destroys items. 
 
 `distillery` (**Distillery**) — This literally refers to a building where liquor is manufactured, but in this context it refers more to a place where distillation is happening. Use a similar term to whatever you choose for the Distillation alchemical process.
 
@@ -47,6 +55,10 @@ Any registry name that ends in `_router` should share the name of the unmodified
 `mirror_labyrinth` (**Mirror Labyrinth**) — The name should imply a huge maze of mirrors.
 
 `power_spike` (**Power Spike**) — The device is literally a spike driven into a device to transmit electricity, but the name is also a pun on a "power spike", a bad event where too much electricity enters a power grid and overloads it. The secondary meaning isn't necessary to preserve.
+
+`prime_aggregator` (**Prime Aggregator**) — The "aggregator" part here refers to how the four different component types are all combined. "Prime" here plays on two definitions:
+* Basic or fundamental. The Aggregator is taking fundamental qualities of the item and materia and combining them with eldrin power and slurry to get a result that isn't possible with materia alone. It refers to both the fundamental qualities of the items AND the way in which eldrin power changes the transmutation at a fundamental level.
+* Of the highest eminence or rank. The Prime Aggregator is a critical part of the infrastructure necessary to make the final two Wisdom Stones, and thus the most important keystone to your alchemical enlightenment. This definition is less important than the first one.
 
 `skywrath_altar` (**Skywrath Altar**) — The name implies that you're setting an item out for the angry judgment of the skies, a poetic reference to being smote by lightning by the gods in various mythologies.
 
