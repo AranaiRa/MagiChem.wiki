@@ -42,6 +42,8 @@ All items are listed alphabetically by their registry name. Items that share a c
 
 `rarefied_waste` (**Rarefied Waste**) — The word "rarefied" implies something lofty, esoteric, or separated from the mundane. You can also reference hidden valuables.
 
+`sonic_bomb` (**Sonic Bomb**) — This is a projectile that destroys crystals using a blast of sound waves. The name should involve the sound waves part, but calling it a bomb isn't strictly necessary.
+
 `sublimation_in_progress` (**Sublimation In Progress**) — This is more of a technical item than a "real" item. The name should imply that the item is a Sublimation craft that is not complete.
 
 `sublimation_primer` (**Sublimation Primer**) — A primer is a book for the uninitiated that lays out basic information in an easy to understand format. It's a book on alchemical sublimation for beginners.
@@ -56,9 +58,11 @@ All items are listed alphabetically by their registry name. Items that share a c
 
 `vinteum_crystal_shard` (**Vinteum Crystal Shard**) — It's very important to make sure that you differentiate between this crystalline state of Vinteum and the common dust form that the player will already be familiar with.
 
+(**Wildergobs**) — This is a word I made up, a portmanteau of "wilderness" and "gob", a somewhat old-fashioned word for a lot of something. Each wildergob has is named with an adjective describing the biome it's associated with: `wildergob_cold` (Boreal Wildergob), `wildergob_end` (Otherworldly Wildergob), `wildergob_depths` (Oceanic Wildergob), `wildergob_hells` (Hellish Wildergob), `wildergob_forests` (Lush Wildergob), `wildergob_mountains` (Mountainous Wildergob), `plains_wildergob` (Plains Wildergob), `wildergob_swamps` (Tropical Wildergob), and `wildergob_wastes` (Arid Wildergob). The only one of these with a special rule for naming is `wildergob_ominous` (Ominous Wildergob). The adjective should imply that there is something wrong or that there is a cause for alarm.
+
 ***
 
-_PLEASE NOTE_: Litanies have a temporary name in English until I come up with something I like better. The original name was "Exaltation", something that uplifts and praises, but I had forgotten that that word was already reserved for an alchemical process that will be introduced after 1.0.0. The name you choose for Litany should reference either that it's a promotion you're giving a construct or its nature as an enchanted scrap of vellum.
+`litany_bearing` (**Litany to Bearing**) — "Bearing" is used because reinforced legs allow a construct to carry the player.
 
 `litany_emptiness` (**Litany to Emptiness**) — "Emptiness" is used because this makes a Basic torso into a Storage torso.
 
@@ -71,6 +75,11 @@ _PLEASE NOTE_: Litanies have a temporary name in English until I come up with so
 `litany_saturation` (**Litany to Saturation**) — "Saturation" refers to filling something to capacity with liquid (although not usually in the context of a container, more like a sponge); it is used because this makes a Basic torso into a Tank torso.
 
 `litany_sorcery` (**Litany to Sorcery**) — "Sorcery" is used because this makes a Basic torso into a Mana torso.
+
+`litany_teleportation` (**Litany to Teleportation**) — is used because this makes Basic legs into Ender legs.
+
+`litany_thrust` (**Litany to Thrust**) — "Thrust" is used to imply the power of rocket legs.
+
 
 ***
 
