@@ -24,7 +24,7 @@
 
 `materia`: The materia item (eg: `magichem:admixture_whimsy`) that activates the supplied crafting output. This MUST be MagiChem materia or you'll never get the recipe to craft.
 
-`passive/item` & `passive/count': What item gets generated when the Conjurer is _not_ being supplied with materia. Count is a mandatory parameter, if you want the recipe to only generate one item then set field D to 1.
+`passive/item` & `passive/count`: What item gets generated when the Conjurer is _not_ being supplied with materia. Count is a mandatory parameter, if you want the recipe to only generate one item then set field D to 1.
 
 `passive/period`: The amount of time, in ticks (1/20 of a second), the Conjurer takes to process while _not_ being supplied with Materia.
 
